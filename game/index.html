@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle that dims you to sleep</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <canvas id="sky" width="1280" height="800"></canvas>
+    <div id="veil"></div>
+    <div id="title">
+      <h1>Lullock</h1>
+      <p class="sub">a bedtime puzzle that dims you to sleep</p>
+      <p class="hint">Turn each ring slowly until its star rests at the top.<br>
+      Drag a ring, or pick one with 1 2 3 and nudge it with &larr; &rarr;.</p>
+      <button id="begin" type="button">Begin, quietly</button>
+      <p class="fine">No score. No timer. Nothing to lose.</p>
+    </div>
+    <div id="words" aria-live="polite"></div>
+    <div id="progress" aria-label="rings at rest"></div>
+    <button id="sound" type="button">sound: on</button>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
